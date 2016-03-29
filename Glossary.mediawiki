@@ -1,6 +1,8 @@
 {|
 |-
-|AT||Acceptance testing
+|AT||[https://en.wikipedia.org/wiki/Acceptance_testing Acceptance testing]
+|-
+|ATDD||[https://en.wikipedia.org/wiki/Acceptance_test-driven_development Acceptance Test-Driven Development]
 |-
 |IB||Interface Board (connecting SUT and PC)
 |-
@@ -8,7 +10,5 @@
 |-
 |SUT||System Under Test
 |-
-|TDD||Test Driven Development
-|-
-|ATDD||Acceptance Test-Driven Development
+|TDD||[https://en.wikipedia.org/wiki/Test-driven_development Test Driven Development]
 |}
