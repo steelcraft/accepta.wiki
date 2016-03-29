@@ -1,0 +1,14 @@
+{|
+|-
+|AT||Acceptance testing
+|-
+|IB||Interface Board (connecting SUT and PC)
+|-
+|PC||Personal Computer (developer's workstation).
+|-
+|SUT||System Under Test
+|-
+|TDD||Test Driven Development
+|-
+|ATDD||Acceptance Test-Driven Development
+|}
