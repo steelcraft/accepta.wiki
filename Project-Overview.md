@@ -11,6 +11,7 @@ The goal of the project “Accepta” (Project) is a development of the toolkit 
 ### Scope of the project
 #### 1. Hardware part
 * Interface board (IB) to connect a system under test (SUT) to a developer's workstation (PC)
+
 #### 2. Software part
 * Protocol for information exchange between IB and PC
 * Testing framework for interpreting of test scenarios and evaluate results of their execution
