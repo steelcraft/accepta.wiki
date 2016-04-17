@@ -4,6 +4,8 @@
 |-
 |ATDD||[https://en.wikipedia.org/wiki/Acceptance_test-driven_development Acceptance Test-Driven Development]
 |-
+|CI||[https://en.wikipedia.org/wiki/Continuous_integration Continuous Integration]
+|-
 |IB||Interface Board (connecting SUT and PC)
 |-
 |PC||Personal Computer (developer's workstation).
