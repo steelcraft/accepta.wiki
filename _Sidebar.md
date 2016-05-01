@@ -6,4 +6,4 @@
 <br>
 [[User Requirements]]
 <br>
-[[System REquirements]]
+[[System Requirements]]
