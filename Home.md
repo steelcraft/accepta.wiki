@@ -9,3 +9,5 @@ All the abbreviations used in the project are collected to form a [[Glossary]]. 
 You can get the main idea of the project from the [[Project Overview]].
 
 End user's expectations are listed in the [[User Requirements]].
+
+The partition [[System Requirements]] contains specifications of **Accepta** in the whole.
