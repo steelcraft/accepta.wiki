@@ -7,3 +7,5 @@ Tools used for project development: <https://github.com/oleghach/accepta/wiki/To
 All the abbreviations used in the project are collected to form a [[Glossary]]. If you can't find some abbreviation there please drop me a message and I'll fix it.
 
 You can get the main idea of the project from the [[Project Overview]].
+
+End user's expectations are listed in the [[User Requirements]].
