@@ -11,4 +11,4 @@
 [[System Requirements]]
 <br>
 [[System Implementation]]
-* [[System Architecture]]
+* [[System Structure]]
