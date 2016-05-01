@@ -11,3 +11,5 @@ You can get the main idea of the project from the [[Project Overview]].
 End user's expectations are listed in the [[User Requirements]].
 
 The partition [[System Requirements]] contains specifications of **Accepta** in the whole.
+
+The Accepta system architecture diagram is shown at [[Accepta System Structure]].
