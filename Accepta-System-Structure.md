@@ -1,0 +1,1 @@
+![Accepta System Structure](https://github.com/steelcraft/accepta/blob/master/doc/Accepta%20System%20Structure.png)
