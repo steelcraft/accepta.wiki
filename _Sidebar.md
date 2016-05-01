@@ -1,3 +1,3 @@
 [[Directory|Home]]
-<b>
+<br>
 [[Glossary]]
