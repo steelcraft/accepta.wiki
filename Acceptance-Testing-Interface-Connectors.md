@@ -1,7 +1,7 @@
 # Explication
 
-DOn
-: Digital Out bit n (from Accepta to SUT)
+DOn: Digital Out bit n (from Accepta to SUT)
+DIn: Digital In bit n (from SUT to Accepta)
 
 # ATI-X1
 |Pin|Signal|
