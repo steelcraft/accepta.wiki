@@ -1,6 +1,8 @@
 {|
 |-
-|AT||[https://en.wikipedia.org/wiki/Acceptance_testing Acceptance testing]
+|AT||[https://en.wikipedia.org/wiki/Acceptance_testing Acceptance Testing]
+|-
+|ATI||Acceptance Testing Interface]
 |-
 |ATDD||[https://en.wikipedia.org/wiki/Acceptance_test-driven_development Acceptance Test-Driven Development]
 |-
