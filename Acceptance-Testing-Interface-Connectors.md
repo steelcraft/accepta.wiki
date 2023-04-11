@@ -6,7 +6,7 @@ DIn: Digital In bit n (from SUT to Accepta)
 
 # ATI-X1
 |Pin|Signal|CPU Module Connector|CPU Module Pin|CPU Module Signal|
-|-:|-|
+|-:|-|-|-:|-|
 |1|+5V
 |2|GND|
 |3|DO0|
