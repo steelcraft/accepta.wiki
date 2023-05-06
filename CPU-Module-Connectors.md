@@ -1,12 +1,12 @@
 # X3
 
-|Pin|Signal|
-|-:|-|
-|1|3.3V|
+|Pin|Signal|Net|Destination|
+|-:|-|-|-|
+|1|3.3V|||
 |2|5V|
-|3|PB07|
+|3|PB07|HOST_Rx|X6.4|
 |4|5V|
-|5|PB06|
+|5|PB06|HOST_Tx|X6.5|
 |6|GND|
 |7|PH15|
 |8|PH13|
