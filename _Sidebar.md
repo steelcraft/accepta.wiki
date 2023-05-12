@@ -2,8 +2,6 @@
 <br>
 [[Glossary]]
 <br>
-[[Tools used for project development]]
-<br>
 [[Project Overview]]
 <br>
 [[User Requirements]]
