@@ -2,7 +2,7 @@
 <br>
 [[Glossary]]
 <br>
-[[Business Requirements]]
+[[Business Requirements Diagram]]
 <br>
 [[Project Overview]]
 <br>
