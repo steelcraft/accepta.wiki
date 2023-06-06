@@ -2,6 +2,8 @@
 <br>
 [[Glossary]]
 <br>
+[[Business Requirements]]
+<br>
 [[Project Overview]]
 <br>
 [[User Requirements]]
