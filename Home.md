@@ -6,6 +6,8 @@ The goal of the Accepta project is a development of the acceptance testing frame
 
 [[Business Requirements Diagram]]
 
+<hr>
+
 You can get the main idea of the project from the [[Project Overview]].
 
 End user's expectations are listed in the [[User Requirements]].
