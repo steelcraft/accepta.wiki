@@ -6,9 +6,9 @@
 <br>
 [[Project Overview]]
 <br>
-[[User Requirements]]
+[System Requirements Diagram](https://github.com/steelcraft/accepta/wiki/System-Requirements-Diagram)
 <br>
-[[System Requirements]]
+[Context Diagram](https://github.com/steelcraft/accepta/wiki/Context-Diagram)
 <br>
 [[System Implementation]]
 <br>
